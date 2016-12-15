@@ -4,3 +4,4 @@ ui-behaviour is a library for binding behaviours by keys or mouse-actions. The i
 The combination of modifiers, keys, mouse buttons _etc._ that initiates a behaviour is called a "trigger" and is constructed from a string description.
 
 The basic syntax for a trigger description is a sequence of modifier and key names separated by spaces.
+Examples are "SPACE", "button1", "shift alt scroll", "ctrl F G".
