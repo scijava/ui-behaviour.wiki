@@ -15,5 +15,11 @@ The following modifiers can be used:
 * `altGraph`
 * `shift`
 * `meta`
-* `win`
-* `double-click`
+* `win` (the windows key)
+* `double-click` (The trigger matches a double-click. This can include "double-clicks" on keys, _e.g._, `shift double-click A` works as expected.)
+
+## Mouse buttons and scrolling
+* `button1` (left mouse button)
+* `button2` (middle mouse button)
+* `button3` (right mouse button)
+* `scroll` (The trigger matches scroll events (both horizontal and vertical). Additional keys and modifiers may be present, _e.g._, `shift A scroll` matches when scrolling while pressing the `shift` and `A` keys. This modifier can only be used to trigger `ScrollBehaviour`s.)
