@@ -23,3 +23,52 @@ The following modifiers can be used:
 * `button2` (middle mouse button)
 * `button3` (right mouse button)
 * `scroll` (The trigger matches scroll events (both horizontal and vertical). Additional keys and modifiers may be present, _e.g._, `shift A scroll` matches when scrolling while pressing the `shift` and `A` keys. This modifier can only be used to trigger `ScrollBehaviour`s.)
+
+## Key names
+Key names are the usual alphanumeric and function keys:
+* `A` ... `Z` (Note that letter keys are always upper-case.)
+* `0` ... `9`
+* `F1` ... `F24`
+
+Moreover the following special key names are supported (as in the [`AWTKeyStroke.getAWTKeyStroke(String)`](https://docs.oracle.com/javase/7/docs/api/java/awt/AWTKeyStroke.html#getAWTKeyStroke(java.lang.String)) method):
+* `ENTER`
+* `BACK_SPACE`
+* `TAB`
+* `CANCEL`
+* `CLEAR`
+* `COMPOSE`
+* `PAUSE`
+* `CAPS_LOCK`
+* `ESCAPE`
+* `SPACE`
+* `PAGE_UP`
+* `PAGE_DOWN`
+* `END`
+* `HOME`
+* `BEGIN`
+* `COMMA`
+* `PERIOD`
+* `SLASH`
+* `SEMICOLON`
+* `EQUALS`
+* `OPEN_BRACKET`
+* `BACK_SLASH`
+* `CLOSE_BRACKET`
+
+These are names for cursor keys:
+* `LEFT`
+* `UP`
+* `RIGHT`
+* `DOWN`
+
+These are names for the numpad keys:
+* `NUMPAD0` ... `NUMPAD9`
+* `MULTIPLY`
+* `ADD`
+* `SEPARATOR`
+* `SUBTRACT`
+* `DECIMAL`
+* `DIVIDE`
+* `DELETE`
+* `NUM_LOCK`
+* `SCROLL_LOCK`
