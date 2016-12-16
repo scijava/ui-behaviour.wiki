@@ -7,3 +7,13 @@ The basic syntax for a trigger description is a sequence of modifier and key nam
 Examples are `SPACE`, `button1`, `shift alt scroll`, and `ctrl F G`.
 
 Additionally, one can specify a combination of modifiers, keys, mouse buttons _etc._ that should be *ignored* when triggering the behaviour. This is a another sequence of modifier and key names separated from the trigger description by "` | `". For example, `ctrl button1 | shift alt` is triggered by pressing the left mouse-button while holding the `ctrl` key. If the `shift` and/or `alt` key are pressed simultaneously, the trigger still matches. To ignore all other modifiers and keys, the special name `all` is used. So, `A | all` is a trigger that matches when the `A` key is pressed, regardless which other modifiers, keys, or buttons are active at the same time.
+
+## Modifier names
+The following modifiers can be used:
+* `ctrl`
+* `alt`
+* `altGraph`
+* `shift`
+* `meta`
+* `win`
+* `double-click`
